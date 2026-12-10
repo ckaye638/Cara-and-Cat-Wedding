@@ -1,91 +1,172 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17251e">
-  <meta name="description" content="A celebration of Cara and Cat at Tioga Gardens on October 2, 2027.">
-  <title>Cara &amp; Cat | A Tale Written in the Stars</title>
-  <style>
-    :root{--night:#17251e;--forest:#263d30;--moss:#71816a;--sage:#b8c2a8;--parchment:#f1e8d5;--gold:#c6a66b;--ink:#263027;--muted:#687064}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--night);color:var(--parchment);font-family:Georgia,'Times New Roman',serif}
-    a{color:inherit}.page{padding:18px;max-width:1240px;margin:auto}
-    .hero{min-height:calc(100vh - 36px);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 22px;border:1px solid rgba(198,166,107,.55);background:radial-gradient(ellipse at 50% 38%,rgba(113,129,106,.34),transparent 48%),linear-gradient(155deg,#263d30 0%,#17251e 62%,#111a16 100%)}
-    .hero:before,.hero:after{content:"";position:absolute;inset:16px;border:1px solid rgba(198,166,107,.24);pointer-events:none}
-    .hero:after{inset:25px;border-color:rgba(198,166,107,.12)}
-    .stars{position:absolute;inset:0;opacity:.65;background-image:radial-gradient(circle at 12% 18%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 82% 23%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 24% 76%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 76% 78%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 50% 12%,#e4d4a6 0 1px,transparent 1.8px)}
-    .hero-content{position:relative;z-index:1;max-width:760px}
-    .sigil{font-size:27px;color:var(--gold);letter-spacing:.35em;margin-bottom:26px}
-    .eyebrow{font:10px/1.8 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--sage)}
-    h1{font-size:clamp(54px,10vw,112px);font-weight:400;line-height:.92;letter-spacing:-.05em;margin:25px 0}
-    h1 span{display:block;font-size:.48em;font-style:italic;color:var(--gold);margin:15px 0}
-    .tagline{font-size:clamp(17px,2.4vw,23px);font-style:italic;color:#e5dcc8;line-height:1.6}
-    .gold-rule{width:100px;height:1px;background:var(--gold);margin:28px auto}
-    .date{font:13px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--parchment)}
-    .section{max-width:900px;margin:0 auto;padding:90px 22px;text-align:center}
-    .section-kicker{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-    h2{font-size:clamp(32px,5vw,48px);font-weight:400;margin:15px 0 22px;color:var(--parchment)}
-    .intro{max-width:650px;margin:0 auto;color:#d3d5c9;font-size:17px;line-height:1.85}
-    .event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:42px auto 0;max-width:680px}
-    .event{padding:30px 18px;border:1px solid rgba(198,166,107,.4);background:rgba(255,255,255,.035)}
-    .event .time{display:block;font-size:30px;color:var(--gold);margin:12px 0}
-    .event .label{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
-    .venue-panel{background:var(--forest);border-top:1px solid rgba(198,166,107,.25);border-bottom:1px solid rgba(198,166,107,.25)}
-    .venue-panel .section{padding-top:78px;padding-bottom:78px}
-    .venue-name{font-size:25px;color:var(--gold);margin:20px 0 8px}
-    .venue-address{color:#d3d5c9;font:13px/1.8 Arial,sans-serif}
-    .button{display:inline-block;margin-top:28px;padding:14px 24px;border:1px solid var(--gold);color:var(--parchment);text-decoration:none;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
-    .button:hover{background:var(--gold);color:var(--night)}
-    footer{text-align:center;padding:34px 16px 48px;color:var(--sage);font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
-    footer .heart{display:block;color:var(--gold);font:24px Georgia,serif;margin-bottom:12px}
-    @media(max-width:560px){.page{padding:9px}.hero{min-height:calc(100vh - 18px);padding:65px 18px}.event-grid{grid-template-columns:1fr;gap:12px}.section{padding:68px 18px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17251e">
+<meta name="description" content="Join Cara and Cat for an enchanted garden wedding at Tioga Gardens on October 2, 2027.">
+<title>Cara &amp; Cat — A Tale Written in the Stars</title>
+<style>
+:root{--midnight:#111b17;--forest:#1d3025;--green:#344b38;--moss:#71836b;--sage:#c1c9b5;--gold:#c5a46a;--gold-light:#e3d0a5;--parchment:#f3ead8;--paper:#e8dcc4;--ink:#273229;--muted:#c9cbbb}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--midnight);color:var(--parchment);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit}.wrap{max-width:1240px;margin:auto;padding:14px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(17,27,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(197,164,106,.28)}
+.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 24px}
+.brand{font-size:20px;color:var(--gold-light);text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end}
+.navlinks a{font:9px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--sage)}
+.navlinks a:hover{color:white}
+.hero{min-height:calc(100svh - 66px);position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:90px 24px;background:radial-gradient(ellipse at 50% 42%,rgba(113,131,107,.38),transparent 44%),radial-gradient(ellipse at 10% 100%,rgba(52,75,56,.5),transparent 45%),linear-gradient(145deg,#263d2d,#17251e 60%,#101914);border:1px solid rgba(197,164,106,.55)}
+.hero:before{content:"";position:absolute;inset:14px;border:1px solid rgba(197,164,106,.32);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:23px;border:1px solid rgba(197,164,106,.12);pointer-events:none}
+.starfield{position:absolute;inset:0;opacity:.65;background-image:radial-gradient(circle at 12% 18%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 82% 23%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 24% 76%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 76% 78%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 50% 12%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 91% 54%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 7% 56%,#f3e5bf 0 1px,transparent 1.8px)}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.crest{width:116px;height:132px;margin:0 auto 28px;display:grid;place-items:center;position:relative;color:var(--gold-light);border:1px solid var(--gold);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%);background:linear-gradient(145deg,rgba(197,164,106,.14),rgba(17,27,23,.2))}
+.crest:before{content:"";position:absolute;inset:7px;border:1px solid rgba(227,208,165,.55);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%)}
+.crest strong{font-size:34px;font-weight:400;letter-spacing:-.08em}.crest small{position:absolute;bottom:23px;font:7px Arial,sans-serif;letter-spacing:.2em}
+.kicker{font:10px/1.8 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--sage)}
+h1{font-size:clamp(58px,10vw,116px);font-weight:400;line-height:.9;letter-spacing:-.055em;margin:24px 0}
+h1 span{display:block;font-size:.42em;font-style:italic;color:var(--gold-light);margin:15px 0}
+.tagline{font-size:clamp(18px,2.4vw,24px);font-style:italic;color:#e6ddc9;line-height:1.6;margin:20px 0}
+.rule{width:110px;height:1px;background:var(--gold);margin:28px auto}
+.date{font:12px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.cta{display:inline-block;margin-top:24px;padding:14px 23px;border:1px solid var(--gold);color:var(--parchment);text-decoration:none;font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
+.cta:hover{background:var(--gold);color:var(--midnight)}
+.countdown{display:flex;justify-content:center;gap:12px;margin:38px auto 0}
+.count{min-width:68px;padding:12px 8px;border:1px solid rgba(197,164,106,.3);background:rgba(10,18,13,.24)}
+.count strong{display:block;font-size:25px;font-weight:400;color:var(--gold-light)}
+.count span{font:8px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--sage)}
+.section{max-width:960px;margin:auto;padding:92px 24px;text-align:center}
+.section-kicker{font:9px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(34px,5vw,52px);font-weight:400;margin:15px 0 22px;color:var(--parchment)}
+.lead{max-width:690px;margin:0 auto;color:#d6d8cb;font-size:17px;line-height:1.9}
+.ornament{color:var(--gold);font-size:21px;letter-spacing:.5em;margin:26px 0}
+.paper-panel{background:var(--parchment);color:var(--ink);position:relative}
+.paper-panel:before{content:"";position:absolute;inset:12px;border:1px solid rgba(151,119,66,.38);pointer-events:none}
+.paper-panel .section{position:relative;z-index:1}
+.paper-panel .section-kicker{color:#7a623a}
+.paper-panel h2{color:var(--ink)}
+.paper-panel .lead{color:#50584c}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:700px;margin:42px auto 0}
+.event{padding:30px 18px;border:1px solid rgba(151,119,66,.48);background:rgba(255,255,255,.24)}
+.event .symbol{font-size:24px;color:#927341}
+.event .time{display:block;font-size:31px;color:#735b35;margin:12px 0}
+.event .label{font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#64705d}
+.venue-band{background:linear-gradient(135deg,#263d2d,#1a2b21);border-top:1px solid rgba(197,164,106,.3);border-bottom:1px solid rgba(197,164,106,.3)}
+.venue-name{font-size:27px;color:var(--gold-light);margin:22px 0 8px}
+.venue-location{font:11px/1.8 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--sage)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0 0}
+.feature{padding:26px 16px;border:1px solid rgba(197,164,106,.3);background:rgba(255,255,255,.025)}
+.feature .icon{font-size:26px;color:var(--gold-light)}
+.feature h3{font-size:20px;font-weight:400;color:var(--gold-light);margin:13px 0 9px}
+.feature p{font-size:14px;line-height:1.7;color:#cbd0c2;margin:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.gallery-tile{min-height:190px;display:grid;place-items:center;padding:18px;border:1px solid rgba(197,164,106,.38);background:radial-gradient(ellipse at 50% 45%,rgba(113,131,107,.3),transparent 70%),linear-gradient(145deg,#263d2d,#17251e);color:var(--gold-light)}
+.gallery-tile span{display:block;font-size:28px;margin-bottom:10px}
+.gallery-tile small{font:9px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sage)}
+.note{font-size:13px;color:var(--sage);font-style:italic;margin-top:22px}
+footer{text-align:center;padding:46px 18px 58px;color:var(--sage);font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+footer .mark{display:block;color:var(--gold);font:28px Georgia,serif;margin-bottom:14px}
+@media(max-width:650px){.nav{padding:12px 15px;align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start;gap:14px}.navlinks a{font-size:8px}.hero{min-height:calc(100svh - 100px);padding:70px 18px}.event-grid{grid-template-columns:1fr}.feature-grid,.gallery-grid{grid-template-columns:1fr}.gallery-tile{min-height:150px}.section{padding:70px 19px}.countdown{gap:6px}.count{min-width:58px;padding:10px 5px}.count strong{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="stars" aria-hidden="true"></div>
-      <div class="hero-content">
-        <div class="sigil" aria-hidden="true">✧ ❧ ✧</div>
-        <div class="eyebrow">A celebration of love, magic &amp; adventure</div>
-        <h1>Cara <span>&amp;</span> Cat</h1>
-        <div class="gold-rule"></div>
-        <p class="tagline">Two hearts. One extraordinary adventure.</p>
-        <p class="date">October 2, 2027</p>
-      </div>
-    </header>
+<nav class="topbar" aria-label="Main navigation">
+ <div class="nav">
+  <a class="brand" href="#home">C² ✧ Cara &amp; Cat</a>
+  <div class="navlinks">
+   <a href="#invitation">Invitation</a><a href="#quest">The Quest</a><a href="#fellowship">Fellowship</a><a href="#garden">The Garden</a><a href="#chronicle">Chronicle</a>
+  </div>
+ </div>
+</nav>
+<main class="wrap">
+<header class="hero" id="home">
+ <div class="starfield" aria-hidden="true"></div>
+ <div class="hero-inner">
+  <div class="crest" aria-label="C squared, Love greater than Chaos"><strong>C²</strong><small>LOVE &gt; CHAOS</small></div>
+  <div class="kicker">A celebration of love, magic &amp; adventure</div>
+  <h1>Cara <span>&amp;</span> Cat</h1>
+  <div class="rule"></div>
+  <p class="tagline">Two hearts. One extraordinary adventure.</p>
+  <p class="date">Saturday · October 2, 2027</p>
+  <a class="cta" href="#invitation">Enter the enchanted garden</a>
+  <div class="countdown" aria-label="Countdown to the wedding">
+   <div class="count"><strong id="days">---</strong><span>Days</span></div>
+   <div class="count"><strong id="hours">--</strong><span>Hours</span></div>
+   <div class="count"><strong id="minutes">--</strong><span>Minutes</span></div>
+   <div class="count"><strong id="seconds">--</strong><span>Seconds</span></div>
+  </div>
+ </div>
+</header>
 
-    <section class="section">
-      <div class="section-kicker">Hear ye, hear ye</div>
-      <h2>An Invitation to a Magical Day</h2>
-      <p class="intro">In a garden touched by enchantment, among winding paths and quiet waters, two adventurers begin their greatest quest yet. Cara and Cat invite you to join their fellowship and celebrate the beginning of their happily ever after.</p>
-      <div class="event-grid">
-        <article class="event">
-          <span class="label">The vows</span>
-          <span class="time">3:00 p.m.</span>
-          <span class="label">Wedding ceremony</span>
-        </article>
-        <article class="event">
-          <span class="label">The feast</span>
-          <span class="time">4:00 p.m.</span>
-          <span class="label">Reception celebration</span>
-        </article>
-      </div>
-    </section>
+<section class="section" id="invitation">
+ <div class="section-kicker">A royal proclamation</div>
+ <h2>An Invitation to a Magical Day</h2>
+ <p class="lead">In a garden touched by enchantment, among winding paths and quiet waters, two adventurers begin their greatest quest yet. Cara and Cat invite you to join their fellowship and celebrate the beginning of their happily ever after.</p>
+ <div class="ornament" aria-hidden="true">✧ ❧ ✧</div>
+ <p class="lead">Come as you are, bring your joy, and prepare for a day filled with love, laughter and a little magic.</p>
+</section>
 
-    <div class="venue-panel">
-      <section class="section">
-        <div class="section-kicker">Our enchanted setting</div>
-        <h2>Where the Garden Becomes a Kingdom</h2>
-        <p class="intro">Join us at Tioga Gardens, where green pathways, tranquil water and garden beauty provide the setting for a day worthy of a storybook.</p>
-        <div class="venue-name">Tioga Gardens</div>
-        <div class="venue-address">Owego, New York</div>
-        <a class="button" href="https://www.tiogagardens.com/" target="_blank" rel="noopener noreferrer">Explore the venue</a>
-      </section>
-    </div>
+<section class="paper-panel" id="quest">
+ <div class="section">
+  <div class="section-kicker">The quest · October 2, 2027</div>
+  <h2>The Day's Enchantment</h2>
+  <p class="lead">Mark the hour, adventurers. The celebration begins with a promise and continues with a feast.</p>
+  <div class="event-grid">
+   <article class="event"><div class="symbol" aria-hidden="true">❧</div><span class="label">The vows</span><span class="time">3:00 p.m.</span><span class="label">Wedding ceremony</span></article>
+   <article class="event"><div class="symbol" aria-hidden="true">✧</div><span class="label">The feast</span><span class="time">4:00 p.m.</span><span class="label">Reception celebration</span></article>
+  </div>
+ </div>
+</section>
 
-    <footer><span class="heart">✧</span>May your own adventures be filled with love · Cara &amp; Cat</footer>
-  </main>
+<section class="section" id="fellowship">
+ <div class="section-kicker">The fellowship</div>
+ <h2>Those Who Share the Journey</h2>
+ <p class="lead">Every great adventure is made brighter by the companions who walk beside us. The names and faces of the wedding party will be added here as the fellowship is assembled.</p>
+ <div class="feature-grid">
+  <article class="feature"><div class="icon" aria-hidden="true">♜</div><h3>The Keepers</h3><p>Family whose love and support have helped shape the story.</p></article>
+  <article class="feature"><div class="icon" aria-hidden="true">⚔</div><h3>The Fellowship</h3><p>Dear friends standing alongside the couple on their wedding day.</p></article>
+  <article class="feature"><div class="icon" aria-hidden="true">✦</div><h3>The Adventurers</h3><p>Every guest who joins the celebration and becomes part of the tale.</p></article>
+ </div>
+</section>
+
+<section class="venue-band" id="garden">
+ <div class="section">
+  <div class="section-kicker">Our enchanted setting</div>
+  <h2>Where the Garden Becomes a Kingdom</h2>
+  <p class="lead">Winding paths, tranquil water and garden beauty set the scene for a celebration worthy of a storybook. We can't wait to share this special place with you.</p>
+  <div class="venue-name">Tioga Gardens</div>
+  <div class="venue-location">Owego · New York</div>
+  <a class="cta" href="https://www.tiogagardens.com/" target="_blank" rel="noopener noreferrer">Explore Tioga Gardens</a>
+ </div>
+</section>
+
+<section class="section" id="chronicle">
+ <div class="section-kicker">The chronicle</div>
+ <h2>Pages from Our Story</h2>
+ <p class="lead">A place for favorite memories, shared adventures and photographs from the celebration. The gallery will come to life as pictures are added.</p>
+ <div class="gallery-grid">
+  <div class="gallery-tile"><div><span>❧</span><small>Our story</small></div></div>
+  <div class="gallery-tile"><div><span>✧</span><small>The celebration</small></div></div>
+  <div class="gallery-tile"><div><span>♧</span><small>Adventures together</small></div></div>
+ </div>
+ <p class="note">More memories will be revealed as the day draws near.</p>
+</section>
+</main>
+<footer><span class="mark">C² · L &gt; C</span>May your own adventures be filled with love · Cara &amp; Cat</footer>
+<script>
+(function(){
+ const target = new Date(2027, 9, 2, 15, 0, 0).getTime();
+ const ids = ['days','hours','minutes','seconds'];
+ function tick(){
+  let distance = Math.max(0, target - Date.now());
+  const values = [Math.floor(distance/86400000),Math.floor(distance%86400000/3600000),Math.floor(distance%3600000/60000),Math.floor(distance%60000/1000)];
+  ids.forEach((id,i)=>{const el=document.getElementById(id);if(el)el.textContent=String(values[i]).padStart(i===0?3:2,'0')});
+ }
+ tick();setInterval(tick,1000);
+})();
+</script>
 </body>
 </html>

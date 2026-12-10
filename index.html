@@ -17,11 +17,10 @@ a{color:inherit}.wrap{max-width:1240px;margin:auto;padding:14px}
 .navlinks{display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end}
 .navlinks a{font:9px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--sage)}
 .navlinks a:hover{color:white}
-.hero{min-height:calc(100svh - 66px);position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:90px 24px;background:radial-gradient(ellipse at 50% 42%,rgba(113,131,107,.38),transparent 44%),radial-gradient(ellipse at 10% 100%,rgba(52,75,56,.5),transparent 45%),linear-gradient(145deg,#421525,#1b0d13 60%,#10090d);border:1px solid rgba(197,164,106,.55)}
-.hero:before{content:"";position:absolute;inset:14px;border:1px solid rgba(197,164,106,.32);pointer-events:none}
-.hero:after{content:"";position:absolute;inset:23px;border:1px solid rgba(197,164,106,.12);pointer-events:none}
-.starfield{position:absolute;inset:0;opacity:.65;background-image:radial-gradient(circle at 12% 18%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 82% 23%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 24% 76%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 76% 78%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 50% 12%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 91% 54%,#f3e5bf 0 1px,transparent 1.8px),radial-gradient(circle at 7% 56%,#f3e5bf 0 1px,transparent 1.8px)}
-.hero-inner{position:relative;z-index:1;max-width:760px}
+.hero{position:relative;overflow:hidden;text-align:center;padding:0;background:#100b0e;border:1px solid rgba(197,164,106,.55)}
+.hero:before,.hero:after{display:none}
+.hero-art{display:block;width:100%;height:auto;}
+.hero-caption{padding:22px 16px 28px;background:linear-gradient(135deg,#421525,#100b0e);color:var(--gold-light);font-style:italic;font-size:clamp(17px,2.5vw,23px)}
 .crest{width:116px;height:132px;margin:0 auto 28px;display:grid;place-items:center;position:relative;color:var(--gold-light);border:1px solid var(--gold);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%);background:linear-gradient(145deg,rgba(197,164,106,.14),rgba(17,27,23,.2))}
 .crest:before{content:"";position:absolute;inset:7px;border:1px solid rgba(227,208,165,.55);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%)}
 .crest strong{font-size:34px;font-weight:400;letter-spacing:-.08em}.crest small{position:absolute;bottom:23px;font:7px Arial,sans-serif;letter-spacing:.2em}
@@ -68,7 +67,7 @@ h2{font-size:clamp(34px,5vw,52px);font-weight:400;margin:15px 0 22px;color:var(-
 .note{font-size:13px;color:var(--sage);font-style:italic;margin-top:22px}
 footer{text-align:center;padding:46px 18px 58px;color:var(--sage);font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
 footer .mark{display:block;color:var(--gold);font:28px Georgia,serif;margin-bottom:14px}
-@media(max-width:650px){.nav{padding:12px 15px;align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start;gap:14px}.navlinks a{font-size:8px}.hero{min-height:calc(100svh - 100px);padding:70px 18px}.event-grid{grid-template-columns:1fr}.feature-grid,.gallery-grid{grid-template-columns:1fr}.gallery-tile{min-height:150px}.section{padding:70px 19px}.countdown{gap:6px}.count{min-width:58px;padding:10px 5px}.count strong{font-size:21px}}
+@media(max-width:650px){.nav{padding:12px 15px;align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start;gap:14px}.navlinks a{font-size:8px}.event-grid{grid-template-columns:1fr}.feature-grid,.gallery-grid{grid-template-columns:1fr}.gallery-tile{min-height:150px}.section{padding:70px 19px}.countdown{gap:6px}.count{min-width:58px;padding:10px 5px}.count strong{font-size:21px}}.navlinks{justify-content:flex-start;gap:14px}.navlinks a{font-size:8px}.hero{min-height:calc(100svh - 100px);padding:70px 18px}.event-grid{grid-template-columns:1fr}.feature-grid,.gallery-grid{grid-template-columns:1fr}.gallery-tile{min-height:150px}.section{padding:70px 19px}.countdown{gap:6px}.count{min-width:58px;padding:10px 5px}.count strong{font-size:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -83,25 +82,17 @@ footer .mark{display:block;color:var(--gold);font:28px Georgia,serif;margin-bott
 </nav>
 <main class="wrap">
 <header class="hero" id="home">
- <div class="starfield" aria-hidden="true"></div>
- <div class="hero-inner">
-  <div class="crest" aria-label="C squared, Love greater than Chaos"><strong>C²</strong><small>LOVE &gt; CHAOS</small></div>
-  <div class="kicker">A celebration of love, magic &amp; adventure</div>
-  <h1>Cara <span>&amp;</span> Cat</h1>
-  <div class="rule"></div>
-  <p class="tagline">Two hearts. One extraordinary adventure.</p>
-  <p class="date">Saturday · October 2, 2027</p>
-  <a class="cta" href="#invitation">Enter the enchanted garden</a>
-  <div class="countdown" aria-label="Countdown to the wedding">
-   <div class="count"><strong id="days">---</strong><span>Days</span></div>
-   <div class="count"><strong id="hours">--</strong><span>Hours</span></div>
-   <div class="count"><strong id="minutes">--</strong><span>Minutes</span></div>
-   <div class="count"><strong id="seconds">--</strong><span>Seconds</span></div>
-  </div>
- </div>
+ <img class="hero-art" src="wedding-hero.png" alt="Cara and Cat's enchanted garden wedding theme: a magical garden with a stone bridge, gazebo, lanterns, dragons, D20 dice, crystals and the C squared crest, in antique gold and fantasy styling.">
+ <div class="hero-caption">Two hearts. One extraordinary adventure. · October 2, 2027</div>
 </header>
 
 <section class="section" id="invitation">
+ <div class="countdown" aria-label="Live countdown to the wedding">
+  <div class="count"><strong id="days">---</strong><span>Days</span></div>
+  <div class="count"><strong id="hours">--</strong><span>Hours</span></div>
+  <div class="count"><strong id="minutes">--</strong><span>Minutes</span></div>
+  <div class="count"><strong id="seconds">--</strong><span>Seconds</span></div>
+ </div>
  <div class="section-kicker">A royal proclamation</div>
  <h2>An Invitation to a Magical Day</h2>
  <p class="lead">In a garden touched by enchantment, among winding paths and quiet waters, two adventurers begin their greatest quest yet. Cara and Cat invite you to join their fellowship and celebrate the beginning of their happily ever after.</p>

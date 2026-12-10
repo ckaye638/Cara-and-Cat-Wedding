@@ -3,49 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f2ec">
-  <meta name="description" content="Join Cara and Cat as they celebrate their wedding on October 2, 2027 at Tioga Gardens.">
-  <title>Cara &amp; Cat | October 2, 2027</title>
+  <meta name="theme-color" content="#17251e">
+  <meta name="description" content="A celebration of Cara and Cat at Tioga Gardens on October 2, 2027.">
+  <title>Cara &amp; Cat | A Tale Written in the Stars</title>
   <style>
-    :root{--ink:#292923;--muted:#6c6b60;--paper:#f7f2ec;--green:#53634e;--gold:#b49359;--line:#d9d0c2}
+    :root{--night:#17251e;--forest:#263d30;--moss:#71816a;--sage:#b8c2a8;--parchment:#f1e8d5;--gold:#c6a66b;--ink:#263027;--muted:#687064}
     *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
-    .page{min-height:100vh;padding:24px}
-    .frame{max-width:1050px;margin:0 auto;border:1px solid var(--line);min-height:calc(100vh - 48px);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(36px,8vw,90px) 22px;background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,.08))}
-    .frame:before,.frame:after{content:"";position:absolute;width:44px;height:44px;border-color:var(--gold);border-style:solid}
-    .frame:before{top:14px;left:14px;border-width:1px 0 0 1px}.frame:after{right:14px;bottom:14px;border-width:0 1px 1px 0}
-    .eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--green)}
-    h1{font-size:clamp(48px,9vw,94px);font-weight:400;line-height:.98;margin:28px 0 18px;letter-spacing:-.045em}
-    h1 span{display:block;font-style:italic;color:var(--green);font-size:.72em;margin:10px 0}
-    .rule{width:90px;height:1px;background:var(--gold);margin:28px auto}
-    .date{font-size:clamp(17px,2.5vw,23px);letter-spacing:.14em;text-transform:uppercase}
-    .venue{margin-top:48px;font-size:22px;color:var(--green)}
-    .times{display:flex;gap:36px;justify-content:center;flex-wrap:wrap;margin-top:16px;font:12px/1.8 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-    .times strong{display:block;font:20px Georgia,serif;letter-spacing:0;color:var(--ink)}
-    .note{max-width:540px;margin:34px auto 0;color:var(--muted);font-size:16px;line-height:1.7}
-    .venue-link{display:inline-block;margin-top:34px;padding:13px 22px;border:1px solid var(--green);color:var(--green);text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
-    .venue-link:hover{background:var(--green);color:white}
-    footer{margin-top:64px;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-    @media(max-width:520px){.page{padding:12px}.frame{min-height:calc(100vh - 24px)}.times{gap:18px}}
+    body{margin:0;background:var(--night);color:var(--parchment);font-family:Georgia,'Times New Roman',serif}
+    a{color:inherit}.page{padding:18px;max-width:1240px;margin:auto}
+    .hero{min-height:calc(100vh - 36px);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 22px;border:1px solid rgba(198,166,107,.55);background:radial-gradient(ellipse at 50% 38%,rgba(113,129,106,.34),transparent 48%),linear-gradient(155deg,#263d30 0%,#17251e 62%,#111a16 100%)}
+    .hero:before,.hero:after{content:"";position:absolute;inset:16px;border:1px solid rgba(198,166,107,.24);pointer-events:none}
+    .hero:after{inset:25px;border-color:rgba(198,166,107,.12)}
+    .stars{position:absolute;inset:0;opacity:.65;background-image:radial-gradient(circle at 12% 18%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 82% 23%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 24% 76%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 76% 78%,#e4d4a6 0 1px,transparent 1.8px),radial-gradient(circle at 50% 12%,#e4d4a6 0 1px,transparent 1.8px)}
+    .hero-content{position:relative;z-index:1;max-width:760px}
+    .sigil{font-size:27px;color:var(--gold);letter-spacing:.35em;margin-bottom:26px}
+    .eyebrow{font:10px/1.8 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--sage)}
+    h1{font-size:clamp(54px,10vw,112px);font-weight:400;line-height:.92;letter-spacing:-.05em;margin:25px 0}
+    h1 span{display:block;font-size:.48em;font-style:italic;color:var(--gold);margin:15px 0}
+    .tagline{font-size:clamp(17px,2.4vw,23px);font-style:italic;color:#e5dcc8;line-height:1.6}
+    .gold-rule{width:100px;height:1px;background:var(--gold);margin:28px auto}
+    .date{font:13px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--parchment)}
+    .section{max-width:900px;margin:0 auto;padding:90px 22px;text-align:center}
+    .section-kicker{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+    h2{font-size:clamp(32px,5vw,48px);font-weight:400;margin:15px 0 22px;color:var(--parchment)}
+    .intro{max-width:650px;margin:0 auto;color:#d3d5c9;font-size:17px;line-height:1.85}
+    .event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:42px auto 0;max-width:680px}
+    .event{padding:30px 18px;border:1px solid rgba(198,166,107,.4);background:rgba(255,255,255,.035)}
+    .event .time{display:block;font-size:30px;color:var(--gold);margin:12px 0}
+    .event .label{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+    .venue-panel{background:var(--forest);border-top:1px solid rgba(198,166,107,.25);border-bottom:1px solid rgba(198,166,107,.25)}
+    .venue-panel .section{padding-top:78px;padding-bottom:78px}
+    .venue-name{font-size:25px;color:var(--gold);margin:20px 0 8px}
+    .venue-address{color:#d3d5c9;font:13px/1.8 Arial,sans-serif}
+    .button{display:inline-block;margin-top:28px;padding:14px 24px;border:1px solid var(--gold);color:var(--parchment);text-decoration:none;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
+    .button:hover{background:var(--gold);color:var(--night)}
+    footer{text-align:center;padding:34px 16px 48px;color:var(--sage);font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+    footer .heart{display:block;color:var(--gold);font:24px Georgia,serif;margin-bottom:12px}
+    @media(max-width:560px){.page{padding:9px}.hero{min-height:calc(100vh - 18px);padding:65px 18px}.event-grid{grid-template-columns:1fr;gap:12px}.section{padding:68px 18px}}
   </style>
 </head>
 <body>
   <main class="page">
-    <section class="frame" aria-labelledby="couple">
-      <div class="eyebrow">Together with their families</div>
-      <h1 id="couple">Cara <span>&amp;</span> Cat</h1>
-      <div class="rule"></div>
-      <div class="eyebrow">Joyfully invite you to celebrate their wedding</div>
-      <p class="date">October 2, 2027</p>
-      <div class="venue">Tioga Gardens · Owego, New York</div>
-      <div class="times">
-        <div><strong>3:00 p.m.</strong>Ceremony</div>
-        <div><strong>4:00 p.m.</strong>Reception</div>
+    <header class="hero">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="sigil" aria-hidden="true">✧ ❧ ✧</div>
+        <div class="eyebrow">A celebration of love, magic &amp; adventure</div>
+        <h1>Cara <span>&amp;</span> Cat</h1>
+        <div class="gold-rule"></div>
+        <p class="tagline">Two hearts. One extraordinary adventure.</p>
+        <p class="date">October 2, 2027</p>
       </div>
-      <p class="note">We can't wait to celebrate this special day with you. More details will be shared here as plans come together.</p>
-      <a class="venue-link" href="https://www.tiogagardens.com/" target="_blank" rel="noopener noreferrer">Visit Tioga Gardens</a>
-      <footer>With love · Cara &amp; Cat</footer>
+    </header>
+
+    <section class="section">
+      <div class="section-kicker">Hear ye, hear ye</div>
+      <h2>An Invitation to a Magical Day</h2>
+      <p class="intro">In a garden touched by enchantment, among winding paths and quiet waters, two adventurers begin their greatest quest yet. Cara and Cat invite you to join their fellowship and celebrate the beginning of their happily ever after.</p>
+      <div class="event-grid">
+        <article class="event">
+          <span class="label">The vows</span>
+          <span class="time">3:00 p.m.</span>
+          <span class="label">Wedding ceremony</span>
+        </article>
+        <article class="event">
+          <span class="label">The feast</span>
+          <span class="time">4:00 p.m.</span>
+          <span class="label">Reception celebration</span>
+        </article>
+      </div>
     </section>
+
+    <div class="venue-panel">
+      <section class="section">
+        <div class="section-kicker">Our enchanted setting</div>
+        <h2>Where the Garden Becomes a Kingdom</h2>
+        <p class="intro">Join us at Tioga Gardens, where green pathways, tranquil water and garden beauty provide the setting for a day worthy of a storybook.</p>
+        <div class="venue-name">Tioga Gardens</div>
+        <div class="venue-address">Owego, New York</div>
+        <a class="button" href="https://www.tiogagardens.com/" target="_blank" rel="noopener noreferrer">Explore the venue</a>
+      </section>
+    </div>
+
+    <footer><span class="heart">✧</span>May your own adventures be filled with love · Cara &amp; Cat</footer>
   </main>
 </body>
 </html>

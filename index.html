@@ -11,16 +11,17 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--midnight);color:var(--parchment);font-family:Georgia,'Times New Roman',serif}
 a{color:inherit}.wrap{max-width:1240px;margin:auto;padding:14px}
-.topbar{position:sticky;top:0;z-index:10;background:rgba(16,11,14,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(197,164,106,.28)}
-.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 24px}
-.brand{font-size:20px;color:var(--gold-light);text-decoration:none;white-space:nowrap}
-.navlinks{display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end}
-.navlinks a{font:9px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--sage)}
-.navlinks a:hover{color:white}
-.hero{position:relative;overflow:hidden;text-align:center;padding:0;background:#100b0e;border:1px solid rgba(197,164,106,.55)}
-.hero:before,.hero:after{display:none}
-.hero-art{display:block;width:100%;height:auto;}
-.hero-caption{padding:22px 16px 28px;background:linear-gradient(135deg,#421525,#100b0e);color:var(--gold-light);font-style:italic;font-size:clamp(17px,2.5vw,23px)}
+.topbar{display:none}
+.hero{position:relative;overflow:hidden;background:#100b0e;border:1px solid rgba(197,164,106,.55);line-height:0;aspect-ratio:3/2}
+.hero-art{display:block;width:100%;height:100%;object-fit:contain}
+.hero-hotspots{position:absolute;inset:0;line-height:normal}
+.hero-nav a{position:absolute;top:1%;height:5.5%;display:block}
+.hero-nav a:nth-child(1){left:16%;width:13%}.hero-nav a:nth-child(2){left:30%;width:14%}.hero-nav a:nth-child(3){left:44%;width:12%}.hero-nav a:nth-child(4){left:56%;width:16%}.hero-nav a:nth-child(5){left:73%;width:14%}
+.hero-countdown{position:absolute;left:30.1%;top:72.2%;width:39.8%;height:9.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:1.3%;align-items:center;text-align:center;color:#f5df9e;text-shadow:0 1px 4px #000}
+.hero-count strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:clamp(14px,3.1vw,42px);font-weight:400;line-height:1.05}
+.hero-count span{display:block;font-family:Georgia,'Times New Roman',serif;font-size:clamp(8px,1.35vw,18px);line-height:1.15;color:#fff0ca}
+.hero-cta{position:absolute;left:38%;top:87.4%;width:24%;height:7%;display:block}
+@media(max-width:650px){.hero-countdown{left:30.1%;top:72.2%;width:39.8%;height:9.5%;gap:1%}.hero-count strong{font-size:clamp(12px,3.1vw,21px)}.hero-count span{font-size:clamp(7px,1.35vw,10px)}}
 .crest{width:116px;height:132px;margin:0 auto 28px;display:grid;place-items:center;position:relative;color:var(--gold-light);border:1px solid var(--gold);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%);background:linear-gradient(145deg,rgba(197,164,106,.14),rgba(17,27,23,.2))}
 .crest:before{content:"";position:absolute;inset:7px;border:1px solid rgba(227,208,165,.55);clip-path:polygon(50% 0,94% 15%,88% 72%,50% 100%,12% 72%,6% 15%)}
 .crest strong{font-size:34px;font-weight:400;letter-spacing:-.08em}.crest small{position:absolute;bottom:23px;font:7px Arial,sans-serif;letter-spacing:.2em}
@@ -72,27 +73,24 @@ footer .mark{display:block;color:var(--gold);font:28px Georgia,serif;margin-bott
 </style>
 </head>
 <body>
-<nav class="topbar" aria-label="Main navigation">
- <div class="nav">
-  <a class="brand" href="#home">C² ✧ Cara &amp; Cat</a>
-  <div class="navlinks">
-   <a href="#invitation">Invitation</a><a href="#quest">The Quest</a><a href="#fellowship">Fellowship</a><a href="#garden">The Garden</a><a href="#chronicle">Chronicle</a>
-  </div>
- </div>
-</nav>
 <main class="wrap">
 <header class="hero" id="home">
- <img class="hero-art" src="wedding-hero.png" alt="Cara and Cat's enchanted garden wedding theme: a magical garden with a stone bridge, gazebo, lanterns, dragons, D20 dice, crystals and the C squared crest, in antique gold and fantasy styling.">
- <div class="hero-caption">Two hearts. One extraordinary adventure. · October 2, 2027</div>
+ <img class="hero-art" src="wedding-hero-live.jpg" alt="Cara and Cat's enchanted garden wedding invitation with a dragon, D20, gazebo, stone bridge, crystals and antique-gold details.">
+ <div class="hero-hotspots">
+  <nav class="hero-nav" aria-label="Wedding page navigation">
+   <a href="#invitation" aria-label="The Invitation"></a><a href="#fellowship" aria-label="The Fellowship"></a><a href="#quest" aria-label="The Quest"></a><a href="#garden" aria-label="The Enchanted Garden"></a><a href="#chronicle" aria-label="The Chronicle"></a>
+  </nav>
+  <div class="hero-countdown" aria-label="Live countdown to the wedding">
+   <div class="hero-count"><strong id="days">---</strong><span>Days</span></div>
+   <div class="hero-count"><strong id="hours">--</strong><span>Hours</span></div>
+   <div class="hero-count"><strong id="minutes">--</strong><span>Minutes</span></div>
+   <div class="hero-count"><strong id="seconds">--</strong><span>Seconds</span></div>
+  </div>
+  <a class="hero-cta" href="#invitation" aria-label="Join our journey"></a>
+ </div>
 </header>
 
 <section class="section" id="invitation">
- <div class="countdown" aria-label="Live countdown to the wedding">
-  <div class="count"><strong id="days">---</strong><span>Days</span></div>
-  <div class="count"><strong id="hours">--</strong><span>Hours</span></div>
-  <div class="count"><strong id="minutes">--</strong><span>Minutes</span></div>
-  <div class="count"><strong id="seconds">--</strong><span>Seconds</span></div>
- </div>
  <div class="section-kicker">A royal proclamation</div>
  <h2>An Invitation to a Magical Day</h2>
  <p class="lead">In a garden touched by enchantment, among winding paths and quiet waters, two adventurers begin their greatest quest yet. Cara and Cat invite you to join their fellowship and celebrate the beginning of their happily ever after.</p>
